@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Enxergue a Negritude</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <canvas id="scene" aria-hidden="true"></canvas>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="topbar glass">
+    <a class="brand" href="#inicio" aria-label="Ir para o início">
+      <span class="brand-mark"></span>
+      Enxergue a Negritude
+    </a>
+
+    <nav aria-label="Seções do site">
+      <a href="#introducao">Introdução</a>
+      <a href="#experiencia">Experiência</a>
+      <a href="#cultura">Cultura</a>
+      <a href="#movimentos">Movimentos</a>
+      <a href="#conclusao">Conclusão</a>
+    </nav>
+
+    <button id="presentBtn" type="button">Modo apresentação</button>
+  </header>
+
+  <aside class="progress-card glass" aria-label="Progresso da apresentação">
+    <span>Parte</span>
+    <strong id="stepNumber">01</strong>
+    <small id="stepName">Introdução</small>
+    <i><b id="progressBar"></b></i>
+  </aside>
+
+  <main>
+    <section id="inicio" class="chapter hero" data-step="00" data-name="Abertura">
+      <div class="copy">
+        <p class="kicker">Pequeno Manual Antirracista</p>
+        <h1>Enxergue<br>a negritude</h1>
+        <p class="lead">
+          Resumo do capítulo escrito por Djamila Ribeiro, organizado em formato de apresentação.
+        </p>
+        <div class="actions">
+          <a class="primary" href="#introducao">Começar</a>
+          <a class="secondary" href="#movimentos">Ver iniciativas</a>
+        </div>
+      </div>
+
+      <div class="hero-panel glass tilt">
+        <span>Mensagem central</span>
+        <p>
+          Valorizar a cultura e a identidade negra é essencial para construir uma sociedade mais justa.
+        </p>
+      </div>
+    </section>
+
+    <section id="introducao" class="chapter split" data-step="01" data-name="Introdução">
+      <div class="visual-card glass tilt">
+        <span>1 minuto</span>
+        <strong>Apresentação do tema</strong>
+      </div>
+
+      <article class="copy">
+        <p class="kicker">1. Introdução</p>
+        <h2>Resumo do capítulo</h2>
+        <p>
+          Bom dia/boa tarde. Hoje vamos apresentar um resumo do capítulo
+          <strong>"Enxergue a negritude"</strong>, do livro
+          <strong>Pequeno Manual Antirracista</strong>, escrito por
+          <strong>Djamila Ribeiro</strong>.
+        </p>
+        <p>
+          Nesse capítulo, a autora mostra como o racismo afeta a vida das pessoas negras e destaca
+          a importância de valorizar a cultura e a identidade negra para construir uma sociedade
+          mais justa.
+        </p>
+      </article>
+    </section>
+
+    <section id="experiencia" class="chapter split reverse" data-step="02" data-name="Experiência">
+      <article class="copy">
+        <p class="kicker">2. Experiência apresentada pela autora</p>
+        <h2>Racismo no cotidiano</h2>
+        <p>
+          No início do capítulo, Djamila Ribeiro relata experiências vividas por pessoas negras e
+          explica como o racismo está presente em diferentes ambientes, como a escola e a sociedade
+          em geral.
+        </p>
+        <p>
+          Ela mostra que preconceitos e estereótipos podem prejudicar a autoestima das pessoas e
+          limitar suas oportunidades.
+        </p>
+        <p>
+          Além disso, a autora explica que muitas vezes a população negra sofre com a exclusão e a
+          invisibilidade, o que contribui para a manutenção das desigualdades.
+        </p>
+      </article>
+
+      <div class="stack">
+        <div class="mini glass">
+          <span>Ambientes</span>
+          <strong>Escola e sociedade</strong>
+          <p>O racismo aparece em espaços diferentes e afeta relações, oportunidades e autoestima.</p>
+        </div>
+        <div class="mini glass">
+          <span>Efeito</span>
+          <strong>Exclusão e invisibilidade</strong>
+          <p>Quando pessoas negras são apagadas, as desigualdades continuam sendo reproduzidas.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="cultura" class="chapter centered" data-step="03" data-name="Cultura">
+      <p class="kicker">3. Valorização da cultura negra</p>
+      <h2>Cultura, estética e pensamento</h2>
+      <p>
+        Outro ponto importante do capítulo é a valorização da cultura, da estética e da produção
+        intelectual negra.
+      </p>
+      <p>
+        Djamila Ribeiro afirma que reconhecer a contribuição da população negra para a sociedade é
+        fundamental para combater a invisibilidade histórica desse grupo.
+      </p>
+      <p>
+        Essa valorização fortalece a identidade e promove maior respeito entre as pessoas.
+      </p>
+
+      <div class="gallery" aria-label="Pontos principais da valorização da cultura negra">
+        <article class="gallery-card glass">
+          <span>Cultura</span>
+          <strong>Reconhecimento</strong>
+          <p>Valorizar a presença negra na formação da sociedade.</p>
+        </article>
+        <article class="gallery-card glass">
+          <span>Estética</span>
+          <strong>Identidade</strong>
+          <p>Fortalecer a autoestima e combater padrões excludentes.</p>
+        </article>
+        <article class="gallery-card glass">
+          <span>Intelectualidade</span>
+          <strong>Produção negra</strong>
+          <p>Dar visibilidade a artistas, escritores e pensadores negros.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="movimentos" class="chapter split" data-step="04" data-name="Movimentos">
+      <article class="copy">
+        <p class="kicker">4. Movimentos e iniciativas importantes</p>
+        <h2>Representatividade em ação</h2>
+        <p>
+          Para defender suas ideias, a autora cita movimentos e iniciativas que contribuíram para o
+          reconhecimento da população negra.
+        </p>
+        <p>
+          Essas iniciativas ajudaram a ampliar a representatividade e a combater o preconceito.
+        </p>
+      </article>
+
+      <div class="orbit glass">
+        <div class="orbit-core">
+          <span>Iniciativas</span>
+          <strong>Negritude</strong>
+        </div>
+        <div class="tag t1">Panteras Negras</div>
+        <div class="tag t2">Teatro Experimental do Negro</div>
+        <div class="tag t3">Projetos culturais</div>
+        <div class="tag t4">Artistas negros</div>
+        <div class="tag t5">Escritores negros</div>
+      </div>
+    </section>
+
+    <section id="conclusao" class="chapter finale" data-step="05" data-name="Conclusão">
+      <div class="final-panel glass">
+        <p class="kicker">5. Conclusão</p>
+        <h2>Reconhecer para transformar</h2>
+        <p>
+          Por fim, Djamila Ribeiro afirma que combater o racismo exige reconhecer as desigualdades
+          existentes e compreender a importância das diferentes identidades e culturas.
+        </p>
+        <p>
+          Ela defende que a valorização da negritude é essencial para a construção de uma sociedade
+          mais justa, igualitária e respeitosa.
+        </p>
+        <p>
+          Assim, o capítulo nos leva a refletir sobre a necessidade de combater o preconceito e
+          promover o reconhecimento e a valorização da população negra.
+        </p>
+        <strong class="thanks">Obrigado pela atenção.</strong>
+      </div>
+    </section>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+</html>
